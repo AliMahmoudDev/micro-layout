@@ -1,0 +1,31 @@
+{
+  "name": "micro-layout",
+  "version": "1.0.0",
+  "description": "A lightweight CSS layout utility library — flexbox grid, responsive containers, and spacing helpers.",
+  "main": "src/micro-layout.css",
+  "style": "src/micro-layout.css",
+  "files": [
+    "src/micro-layout.css",
+    "src/micro-layout.min.css"
+  ],
+  "scripts": {
+    "build": "cleancss -o src/micro-layout.min.css src/micro-layout.css",
+    "test": "echo \"No tests yet — CSS is tested visually in demo/index.html\""
+  },
+  "keywords": [
+    "css",
+    "layout",
+    "flexbox",
+    "grid",
+    "utility",
+    "responsive",
+    "micro",
+    "lightweight"
+  ],
+  "author": "Ali Mahmoud <123aliactionx5@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AliMahmoudDev/micro-layout"
+  }
+}
